@@ -1,13 +1,36 @@
-import { useState } from 'react'
+import { useState } from "react";
+import ListaProdutos from "./components/ListaProdutos";
+import Contador from "./components/Contador";
 
 function App() {
-  const [count, setCount] = useState(0)
+  const produtos = [
+    { id: 1, nome: "Notebook", categoria: "eletronicos" },
+    { id: 2, nome: "Camiseta", categoria: "roupas" },
+    { id: 3, nome: "Geladeira", categoria: "eletrodomesticos" },
+    { id: 4, nome: "Calça", categoria: "roupas" },
+    { id: 5, nome: "Celular", categoria: "eletronicos" },
+  ];
+
+  const [categoriaSelecionada, setCategoriaSelecionada] = useState("");
 
   return (
     <div>
-      <h1>useMemo hook</h1>
+      <h1>Lista de Produtos</h1>
+
+      <label htmlFor="">
+        Filtrar por categoria {""}
+        <select value={categoriaSelecionada} onChange={(e) => setCategoriaSelecionada(e.target.value)}>
+          <option value="">Todas</option>
+          <option value="eletronicos">Eletrônicos</option>
+          <option value="roupas">Roupas</option>
+          <option value="eletrodomesticos">Eletrodomésticos</option>
+        </select>
+      </label>
+
+      <ListaProdutos produtos={produtos} categoria={categoriaSelecionada} />
+      <Contador />
     </div>
-  )
+  );
 }
 
-export default App
+export default App;
