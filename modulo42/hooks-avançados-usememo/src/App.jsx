@@ -12,6 +12,7 @@ function App() {
   ];
 
   const [categoriaSelecionada, setCategoriaSelecionada] = useState("");
+  const [contador, setContador] = useState(0);
 
   return (
     <div>
