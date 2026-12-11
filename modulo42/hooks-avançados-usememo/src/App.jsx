@@ -1,4 +1,4 @@
-import { useMemo, useState } from "react";
+import { useCallback, useMemo, useState } from "react";
 import ListaProdutos from "./components/ListaProdutos";
 import Contador from "./components/Contador";
 
@@ -16,6 +16,10 @@ function App() {
 
   const [categoriaSelecionada, setCategoriaSelecionada] = useState("");
   const [contador, setContador] = useState(0);
+
+  const incrementar = useCallback(() => {
+    setContador((prev) => prev + 1)
+  }, []);
 
   return (
     <div>
@@ -36,10 +40,7 @@ function App() {
 
       <ListaProdutos produtos={produtos} categoria={categoriaSelecionada} />
 
-      <Contador
-        valor={contador}
-        incrementar={() => setContador((prev) => prev + 1)}
-      />
+      <Contador valor={contador} incrementar={incrementar} />
     </div>
   );
 }

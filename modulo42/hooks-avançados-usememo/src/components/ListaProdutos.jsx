@@ -1,4 +1,4 @@
-import { useMemo } from "react";
+import React, { useMemo } from "react";
 import Produto from "./Produto";
 
 function ListaProdutos({ produtos, categoria }) {
