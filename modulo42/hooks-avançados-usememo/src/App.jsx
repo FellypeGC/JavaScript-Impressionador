@@ -29,7 +29,8 @@ function App() {
       </label>
 
       <ListaProdutos produtos={produtos} categoria={categoriaSelecionada} />
-      <Contador />
+
+      <Contador valor={contador} incrementar={() => setContador(prev => prev + 1)} />
     </div>
   );
 }

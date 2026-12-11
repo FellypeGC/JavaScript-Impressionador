@@ -1,7 +1,13 @@
-function Contador() {
+import React from "react";
+
+function Contador({ valor, incrementar }) {
+  console.log("Rendering counter");
   return (
-    <h1>Contador</h1>
+    <div>
+      <h2>Contador: {valor}</h2>
+      <button onClick={incrementar}>Incrementar</button>
+    </div>
   )
 }
 
-export default Contador;
+export default React.memo(Contador);
