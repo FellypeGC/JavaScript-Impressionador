@@ -19,4 +19,4 @@ function ListaProdutos({ produtos, categoria }) {
   );
 }
 
-export default ListaProdutos;
+export default React.memo(ListaProdutos);
