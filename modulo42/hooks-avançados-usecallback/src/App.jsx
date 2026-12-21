@@ -1,4 +1,4 @@
-import { useCallback, useState } from 'react'
+import { useCallback, useEffect, useState } from 'react'
 
 function App() {
   const [horaAtual, setHoraAtual] = useState("00:00:00");
@@ -7,7 +7,9 @@ function App() {
     setHoraAtual(novaHora);
   }, []);
 
-  
+  useEffect(() => {
+    atualizarHora();
+  }, [atualizarHora]);
 
   return (
     <div style={{ textAlign: "center", fontSize: "3rem", marginTop: "2rem" }}>
