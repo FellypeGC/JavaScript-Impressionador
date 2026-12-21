@@ -1,7 +1,6 @@
 import { useState } from 'react'
 
 function App() {
-  // TO-DO: 1. Create a state to store current hour/time
   const [horaAtual, setHoraAtual] = useState("");
 
   return (
