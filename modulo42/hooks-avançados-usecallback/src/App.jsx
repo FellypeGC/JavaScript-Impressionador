@@ -1,14 +1,19 @@
 import { useCallback, useEffect, useState } from 'react'
 
 function App() {
-  const [horaAtual, setHoraAtual] = useState("00:00:00");
+  const [horaAtual, setHoraAtual] = useState(() => {
+    const agora = new Date().toLocaleTimeString();
+    return agora;
+  });
   const atualizarHora = useCallback(() => {
-    const novaHora = "00:00:01";
+    const novaHora = new Date().toLocaleTimeString();
     setHoraAtual(novaHora);
   }, []);
 
   useEffect(() => {
-    atualizarHora();
+    const intervalo = setInterval(atualizarHora, 1000);
+
+    return () => clearInterval(intervalo);
   }, [atualizarHora]);
 
   return (
