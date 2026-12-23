@@ -8,6 +8,12 @@ function App() {
     { id: 3, nome: "Geladeira" },
   ]);
 
+  const removerItem = useCallback((id) => {
+    setCarrinho((prevCarrinho) =>
+      prevCarrinho.filter((item) => item.id !== id),
+    );
+  }, []);
+
   return (
     <div style={{ padding: "2rem" }}>
       <h1>Carrinho de Compras</h1>
