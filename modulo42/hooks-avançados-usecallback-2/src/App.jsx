@@ -1,4 +1,5 @@
 import { useState } from 'react'
+import ListaCarrinho from './components/ListaCarrinho';
 
 function App() {
   const [carrinho, setCarrinho] = useState([
@@ -8,7 +9,11 @@ function App() {
   ]);
 
   return (
-    <div>App</div>
+    <div style={{ padding: "2rem" }}>
+      <h1>Carrinho de Compras</h1>
+
+      <ListaCarrinho />
+    </div>
   )
 }
 
