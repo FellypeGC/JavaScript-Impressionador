@@ -1,5 +1,5 @@
-import { useState } from 'react'
-import ListaCarrinho from './components/ListaCarrinho';
+import { useCallback, useState } from "react";
+import ListaCarrinho from "./components/ListaCarrinho";
 
 function App() {
   const [carrinho, setCarrinho] = useState([
@@ -12,9 +12,9 @@ function App() {
     <div style={{ padding: "2rem" }}>
       <h1>Carrinho de Compras</h1>
 
-      <ListaCarrinho />
+      <ListaCarrinho itens={carrinho} onRemover={removerItem} />
     </div>
-  )
+  );
 }
 
-export default App
+export default App;
