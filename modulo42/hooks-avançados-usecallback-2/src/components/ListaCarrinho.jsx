@@ -1,8 +1,13 @@
 import React from 'react'
+import ItemCarrinho from './ItemCarrinho'
 
-function ListaCarrinho() {
+function ListaCarrinho({ itens, onRemover }) {
   return (
-    <div>ListaCarrinho</div>
+    <ul>
+      {itens.map((item) => (
+        <ItemCarrinho key={item.id} item={item} onRemover={onRemover} />
+      ))}
+    </ul>
   )
 }
 
