@@ -1,9 +1,27 @@
-import React from 'react'
+import React from "react";
 
-function ItemCarrinho() {
+function ItemCarrinho({ item, onRemover }) {
+  console.log("Rendering: ", item.nome); // Log to verify if the component will be rendered
+
   return (
-    <div>ItemCarrinho</div>
-  )
+    <li style={{ marginBottom: "10px" }}>
+      {item.nome}
+      <button
+        style={{
+          padding: "5px 10px",
+          marginLeft: "10px",
+          background: "red",
+          color: "white",
+          border: "none",
+          borderRadius: "5px",
+          cursor: "pointer",
+        }}
+        onClick={() => onRemover(item.id)}
+      >
+        Remover
+      </button>
+    </li>
+  );
 }
 
-export default ItemCarrinho
+export default React.memo(ItemCarrinho);
