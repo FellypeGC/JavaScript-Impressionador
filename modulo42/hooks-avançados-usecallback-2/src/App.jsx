@@ -2,7 +2,7 @@ import { useCallback, useState } from "react";
 import ListaCarrinho from "./components/ListaCarrinho";
 
 function App() {
-  const [carrinho, setCarrinho] = useState([
+  const [cart, setCart] = useState([
     { id: 1, nome: "Notebook" },
     { id: 2, nome: "Camiseta" },
     { id: 3, nome: "Geladeira" },
