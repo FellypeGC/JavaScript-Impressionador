@@ -9,8 +9,8 @@ function App() {
   ]);
 
   const removerItem = useCallback((id) => {
-    setCart((prevCarrinho) =>
-      prevCarrinho.filter((item) => item.id !== id),
+    setCart((prevCart) =>
+      prevCart.filter((item) => item.id !== id),
     );
   }, []);
 
