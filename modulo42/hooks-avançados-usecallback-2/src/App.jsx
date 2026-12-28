@@ -8,7 +8,7 @@ function App() {
     { id: 3, nome: "Geladeira" },
   ]);
 
-  const removerItem = useCallback((id) => {
+  const removeItem = useCallback((id) => {
     setCart((prevCart) =>
       prevCart.filter((item) => item.id !== id),
     );
