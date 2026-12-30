@@ -18,7 +18,7 @@ function App() {
     <div style={{ padding: "2rem" }}>
       <h1>Carrinho de Compras</h1>
 
-      <ListaCarrinho itens={cart} onRemover={removeItem} />
+      <ListaCarrinho itens={cart} onRemove={removeItem} />
     </div>
   );
 }
