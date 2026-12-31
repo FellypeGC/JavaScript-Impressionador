@@ -16,7 +16,7 @@ function ItemCarrinho({ item, onRemover }) {
           borderRadius: "5px",
           cursor: "pointer",
         }}
-        onClick={() => onRemover(item.id)}
+        onClick={() => onRemove(item.id)}
       >
         Remover
       </button>
