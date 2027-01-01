@@ -1,6 +1,6 @@
 import React from "react";
 
-function ItemCarrinho({ item, onRemover }) {
+function ItemCarrinho({ item, onRemove }) {
   console.log("Rendering: ", item.nome); // Log to verify if the component will be rendered
 
   return (
